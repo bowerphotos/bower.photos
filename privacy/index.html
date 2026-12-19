@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보 처리방침 · Privacy policy | Bower Photos</title>
+  <link rel="canonical" href="https://bower.photos/privacy/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../index.html">Bower</a>
+    <nav lang="en"><a href="../support.html">Support</a><a href="./" aria-current="page">Privacy</a></nav>
+  </div>
+</header>
+
+<!-- Text in <mark class="todo"> is not decided yet. Fill in every one, in both languages, before this page is published. -->
+<main class="wrap narrow">
+  <nav class="languages" aria-label="언어 · Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a></nav>
+
+  <article id="ko" lang="ko">
+    <h1>개인정보 처리방침</h1>
+    <p>마지막 수정일: 2026년 12월 19일</p>
+    <p class="notice">이 방침은 베타 시험 중인 Bower iPhone 앱과 이 웹사이트에 적용됩니다. 정식으로 공개하기 전에 다시 고칩니다.</p>
+    <p>Bower Photos(이하 "Bower")는 대한민국에 있는 개인 개발자 <mark class="todo">[운영자 이름]</mark>이 운영합니다. 아래에 적은 정보를 어떻게 쓸지는 운영자가 정하고 책임집니다.</p>
+
+    <h2>모으는 정보와 쓰는 곳</h2>
+    <table>
+      <thead><tr><th scope="col">정보</th><th scope="col">쓰는 곳</th></tr></thead>
+      <tbody>
+        <tr><td>이메일로 가입하면 이메일 주소와 비밀번호의 단방향 해시. 비밀번호 자체는 저장하지 않습니다.</td><td>계정 만들기, 로그인, 확인 코드와 계정 안내 메일 보내기</td></tr>
+        <tr><td>Apple로 로그인하면 Apple이 주는 계정 식별자, 이메일 주소(가리기를 고르면 Apple의 전달용 주소), 암호화한 연결 토큰. 앱이 이름도 요청해 서버로 보내지만 서버는 저장하지 않습니다.</td><td>로그인, 계정 안내 메일 보내기, 계정을 삭제할 때 Apple 연결 끊기</td></tr>
+        <tr><td>Bower에 올린 사진과 동영상, 미리보기 이미지. 기기에서 암호화한 뒤 올립니다.</td><td>사진을 보관하고 돌려주기</td></tr>
+        <tr><td>파일 이름, 촬영 시각과 위치 같은 촬영 정보, 앨범 이름, 즐겨찾기. 기기에서 암호화한 뒤 올립니다.</td><td>사진을 보여 주고 정리하기</td></tr>
+        <tr><td>계정과 항목의 식별 번호, 파일 크기, 올린 시각, 앨범에 든 항목, 삭제 상태, 같은 파일을 찾는 데 쓰는 코드. 운영자가 볼 수 있는 정보입니다.</td><td>동기화, 저장 한도 계산, 업로드 확인, 중복 방지</td></tr>
+        <tr><td>사진을 푸는 계정 키의 사본. 아래 "계정 키"에서 설명합니다.</td><td>새 기기에서 사진을 다시 열기</td></tr>
+        <tr><td>복구 키의 단방향 해시와 만든 날짜</td><td>복구 키가 맞는지 확인하기</td></tr>
+        <tr><td>로그인 세션, 가입과 키 전달과 삭제 요청 같은 계정 기록, IP 주소와 이메일 주소의 해시로 센 시도 횟수</td><td>보안, 반복된 로그인 시도 막기</td></tr>
+        <tr><td>진단 정보: 어떤 요청을 했는지, 결과, 걸린 시간, 크기, 오류 종류, 앱 버전, iOS 버전, 기기 종류. 사진, 파일 이름, 이메일 주소는 넣지 않습니다.</td><td>문제를 찾아 고치기</td></tr>
+        <tr><td>보내 주신 메일과 TestFlight 피드백</td><td>답변하고 문제 고치기</td></tr>
+      </tbody>
+    </table>
+    <p>앱은 사진 보관함에 접근해도 되는지 묻습니다. 모든 사진, 고른 사진만, 허용 안 함 중에서 고를 수 있고 iOS 설정에서 언제든 바꿀 수 있습니다.</p>
+    <p>위치가 담긴 사진을 앱에서 열면, 지역 이름을 보여 주려고 앱이 그 사진의 좌표를 Apple에 보냅니다.</p>
+
+    <h2>계정 키</h2>
+    <p>사진은 계정마다 다른 키로 암호화합니다. 이 키는 Bower 서버가 만들고, 서버의 키 관리 시스템으로 한 번 더 암호화한 사본을 보관합니다. 새 기기에서 로그인하면 서버가 사본을 풀어 그 기기에 전달합니다.</p>
+    <p>따라서 운영자가 사진을 여는 일이 기술적으로 가능합니다. 운영자는 이용자가 복구를 요청했거나 법에 따라 해야 할 때가 아니면 사진을 열지 않습니다. 사진으로 AI 모델을 학습시키거나, 광고를 보여 주거나, 다른 앱에서의 활동을 추적하거나, 정보를 팔지 않습니다.</p>
+
+    <h2>보관하는 기간</h2>
+    <ul>
+      <li>계정과 사진: 계정을 쓰는 동안 보관합니다.</li>
+      <li>Bower에서 지운 사진: "최근 삭제된 항목"에 30일 동안 있다가 영구 삭제됩니다. 바로 영구 삭제할 수도 있습니다. 저장소의 파일은 영구 삭제된 뒤 보통 며칠 안에 지워집니다.</li>
+      <li>지운 사진의 암호화된 파일 이름과 촬영 정보, 삭제 기록: 지운 사진이 다시 나타나지 않도록 계정을 삭제할 때까지 보관합니다.</li>
+      <li>서버 백업: 만든 날부터 최대 30일 동안 보관합니다. 계정 정보, 암호화된 계정 키, 앨범 정보가 들어 있고 사진 파일은 들어 있지 않습니다. 서버에서 지운 정보도 이 기간에는 백업에 남습니다.</li>
+      <li>로그인 세션: 로그아웃하거나 만료된 뒤 하루쯤 지나면 지웁니다. 시도 횟수 기록도 하루쯤 지나면 지웁니다.</li>
+      <li>진단 정보: 요청 기록은 14일, 합산한 수치는 90일 동안 보관합니다.</li>
+      <li>문의 메일: 문의가 끝난 뒤 최대 1년 동안 보관합니다.</li>
+    </ul>
+
+    <h2 id="ko-delete">계정 삭제</h2>
+    <p>앱의 "설정"에서 "계정 삭제"를 누르면 계정을 삭제할 수 있습니다.</p>
+    <ol>
+      <li>요청하면 모든 기기에서 바로 로그아웃되고, Apple로 로그인한 계정은 Apple 연결도 끊습니다.</li>
+      <li>30일 안에 다시 로그인하면 계정을 되살릴 수 있습니다.</li>
+      <li>30일이 지나면 사진, 앨범, 계정 키, 복구 키, 로그인 정보를 영구 삭제합니다. 그 뒤에는 되돌릴 수 없습니다.</li>
+      <li>서버 백업에 남은 계정 정보는 그때부터 최대 30일 안에 사라집니다.</li>
+    </ol>
+    <p>삭제를 마쳤다는 증거로 계정 번호의 단방향 해시와 요청한 날짜, 삭제한 날짜만 남깁니다. iPhone에 있는 사진은 건드리지 않습니다.</p>
+    <p>앱을 쓸 수 없으면 계정에 등록한 주소로 <a href="mailto:jeff@bower.photos">jeff@bower.photos</a>에 메일을 보내 주세요.</p>
+
+    <h2>정보를 두는 곳과 국외 이전</h2>
+    <p>정보는 이용자가 사는 나라 밖에 저장될 수 있습니다. 앱을 쓸 때 암호화된 연결로 보내며, 위에 적은 기간 동안 보관합니다. 아래 사업자는 접속한 기기의 IP 주소를 볼 수 있습니다.</p>
+    <table>
+      <thead><tr><th scope="col">사업자</th><th scope="col">맡은 일</th><th scope="col">위치</th></tr></thead>
+      <tbody>
+        <tr><td>Wasabi</td><td>암호화된 사진과 동영상, 암호화된 서버 백업 보관</td><td><mark class="todo">[버킷 지역]</mark></td></tr>
+        <tr><td><mark class="todo">[서버 사업자]</mark></td><td>앱 서버, 데이터베이스, 암호화된 계정 키</td><td><mark class="todo">[서버 위치]</mark></td></tr>
+        <tr><td><mark class="todo">[메일 발송 사업자]</mark></td><td>확인 코드와 계정 안내 메일 발송</td><td><mark class="todo">[처리 위치]</mark></td></tr>
+        <tr><td>Oracle Cloud</td><td>운영자가 관리하는 진단 정보 서버</td><td>일본 오사카</td></tr>
+        <tr><td>Apple</td><td>Apple로 로그인, 사진 위치의 지역 이름, TestFlight 배포와 피드백</td><td>Apple이 정한 곳</td></tr>
+        <tr><td>Microsoft 365</td><td>문의 메일</td><td>Microsoft가 정한 곳</td></tr>
+        <tr><td>GitHub Pages</td><td>이 웹사이트. GitHub이 방문자의 IP 주소를 기록합니다.</td><td>미국 등</td></tr>
+      </tbody>
+    </table>
+    <p>이 이전에 동의하지 않으면 계정을 만들지 말아 주세요. 이 웹사이트는 쿠키와 방문 분석 도구를 쓰지 않습니다.</p>
+
+    <h2>이용자의 권리</h2>
+    <p>자신의 개인정보를 보거나, 고치거나, 지우거나, 사본을 받거나, 처리를 멈추라고 요청할 수 있고 동의를 거둘 수도 있습니다. 동의를 거두면 서비스를 계속 드리지 못할 수 있습니다. 대한민국의 개인정보보호위원회처럼 사는 나라의 감독 기관에 불만을 접수할 수도 있습니다.</p>
+
+    <h2>어린이</h2>
+    <p>Bower는 만 14세 미만을 대상으로 하지 않으며, 알면서 이들의 정보를 모으지 않습니다.</p>
+
+    <h2>변경과 문의</h2>
+    <p>방침이 바뀌면 이 페이지에 올리고, 중요한 변경은 이용자에게 알립니다. 개인정보 보호책임자는 <mark class="todo">[운영자 이름]</mark>이며 <a href="mailto:jeff@bower.photos">jeff@bower.photos</a>로 연락할 수 있습니다.</p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Privacy policy</h1>
+    <p>Last updated 19 December 2026.</p>
+    <p class="notice">This policy covers the Bower iPhone app during beta testing, and this website. It will be revised before public release.</p>
+    <p>Bower Photos ("Bower", "we") is run by <mark class="todo">[operator name]</mark>, an independent developer based in South Korea, who decides how the data described here is used and is responsible for it.</p>
+
+    <h2>What we collect and why</h2>
+    <table>
+      <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>If you sign up with email: your email address and a one-way hash of your password. We do not store the password itself.</td><td>Creating your account, signing you in, and emailing you codes and account notices</td></tr>
+        <tr><td>If you use Sign in with Apple: the account identifier Apple gives us, your email address (or Apple's relay address if you hide it) and an encrypted connection token. The app also asks for your name and sends it to our server, which does not store it.</td><td>Signing you in, emailing you account notices, and disconnecting Apple when you delete your account</td></tr>
+        <tr><td>The photos and videos you back up, and their previews, encrypted on your device before upload</td><td>Storing your library and returning it to you</td></tr>
+        <tr><td>File names, capture details such as time and location, album names and favourites, encrypted on your device before upload</td><td>Showing and organising your library</td></tr>
+        <tr><td>Account and item identifiers, file sizes, upload times, album membership, deletion status, and codes used to spot identical files. We can read these.</td><td>Syncing, storage limits, checking uploads and avoiding duplicates</td></tr>
+        <tr><td>A copy of the account key that unlocks your photos. See "Your account key" below.</td><td>Opening your library on a new device</td></tr>
+        <tr><td>A one-way hash of your recovery key and the date you created it</td><td>Checking your recovery key</td></tr>
+        <tr><td>Sign-in sessions, account events such as sign-up, key delivery and deletion requests, and attempt counts kept under a hash of the IP or email address</td><td>Security and limiting repeated sign-in attempts</td></tr>
+        <tr><td>Diagnostics: which request was made, its result, duration and size, the kind of error, the app version, iOS version and device type. They do not include photos, file names or email addresses.</td><td>Finding and fixing faults</td></tr>
+        <tr><td>Emails and TestFlight feedback you send us</td><td>Answering you and fixing problems</td></tr>
+      </tbody>
+    </table>
+    <p>The app asks for access to your photo library. You can allow all photos, only selected photos, or none, and change this in iOS Settings.</p>
+    <p>When you open a photo that has a location, the app sends its coordinates to Apple to show the name of the place.</p>
+
+    <h2>Your account key</h2>
+    <p>Photos are encrypted with a key that is different for each account. Our server creates this key and keeps a copy, encrypted again by a key management system on the server. When you sign in on a new device, the server unlocks the copy and gives it to that device.</p>
+    <p>This means it is technically possible for us to open your photos. We do so only to carry out recovery you ask for, or where the law requires it. We do not use your photos to train AI models, show ads, track you across other apps or sell your data.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>Your account and library: while your account is open.</li>
+      <li>Photos you delete in Bower: 30 days in Recently Deleted, then permanently deleted. You can also delete them permanently right away. The stored files are usually erased within a few days of permanent deletion.</li>
+      <li>The encrypted file names and capture details of deleted photos, and a record of the deletion: until you delete your account, so that deleted photos do not come back.</li>
+      <li>Server backups: up to 30 days from when each is made. They hold account details, encrypted account keys and album data, not photo files. Data deleted from the server stays in backups for this time.</li>
+      <li>Sign-in sessions: removed about a day after you log out or they expire. Attempt counts are also removed after about a day.</li>
+      <li>Diagnostics: 14 days for request records, 90 days for combined measurements.</li>
+      <li>Support emails: up to one year after the matter is closed.</li>
+    </ul>
+
+    <h2 id="en-delete">Deleting your account</h2>
+    <p>You can delete your account in the app: open Settings and tap Delete Account.</p>
+    <ol>
+      <li>You are logged out on every device right away. If you used Sign in with Apple, we also disconnect it.</li>
+      <li>For 30 days you can log in again and restore the account.</li>
+      <li>After 30 days we permanently delete your photos, albums, account key, recovery key and sign-in details. This cannot be undone.</li>
+      <li>Account details left in server backups are gone within a further 30 days.</li>
+    </ol>
+    <p>As proof of deletion we keep only a one-way hash of the account number, the date you asked and the date we deleted it. Photos on your iPhone are not touched.</p>
+    <p>If you cannot use the app, email <a href="mailto:jeff@bower.photos">jeff@bower.photos</a> from the address on your account.</p>
+
+    <h2>Where your data goes (international transfer)</h2>
+    <p>Your data may be stored outside your country. It is sent over encrypted connections when you use the app, and kept for the periods above. The providers below can see the IP address of a device that connects to them.</p>
+    <table>
+      <thead><tr><th scope="col">Provider</th><th scope="col">What for</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        <tr><td>Wasabi</td><td>Storage of encrypted photos and videos, and encrypted server backups</td><td><mark class="todo">[bucket region]</mark></td></tr>
+        <tr><td><mark class="todo">[server provider]</mark></td><td>App server, database and encrypted account keys</td><td><mark class="todo">[server location]</mark></td></tr>
+        <tr><td><mark class="todo">[email provider]</mark></td><td>Sending codes and account notices</td><td><mark class="todo">[processing location]</mark></td></tr>
+        <tr><td>Oracle Cloud</td><td>Diagnostics server, run by us</td><td>Osaka, Japan</td></tr>
+        <tr><td>Apple</td><td>Sign in with Apple, place names for photo locations, TestFlight delivery and feedback</td><td>As set by Apple</td></tr>
+        <tr><td>Microsoft 365</td><td>Support email</td><td>As set by Microsoft</td></tr>
+        <tr><td>GitHub Pages</td><td>This website. GitHub logs visitor IP addresses.</td><td>United States and other countries</td></tr>
+      </tbody>
+    </table>
+    <p>If you do not agree to this transfer, please do not create an account. This website sets no cookies and runs no analytics.</p>
+
+    <h2>Your rights</h2>
+    <p>You can ask to see, correct, delete or receive a copy of your personal data, ask us to stop processing it, or withdraw your consent. Withdrawing consent may mean we can no longer provide the service. You can also complain to your data protection authority, such as the Personal Information Protection Commission in South Korea.</p>
+
+    <h2>Children</h2>
+    <p>Bower is not directed at children under 14, and we do not knowingly collect their data.</p>
+
+    <h2>Changes and contact</h2>
+    <p>We will post changes on this page and tell account holders about significant ones. The person responsible for data protection is <mark class="todo">[operator name]</mark>, at <a href="mailto:jeff@bower.photos">jeff@bower.photos</a>.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Bower Photos</span>
+    <a href="mailto:jeff@bower.photos">jeff@bower.photos</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -245,6 +245,12 @@ footer {
 .narrow ol li, .narrow ul li { margin-bottom: 8px; }
 table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 10px 12px 10px 0; }
+.languages { margin: 8px 0 28px; }
+.languages a { color: var(--accent); text-decoration: underline; }
+.narrow article + article { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 48px; }
+:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+article:lang(ko) :is(h1, h2) { font-family: inherit; font-weight: 700; }
+.todo { background: #FFE58A; color: #191C1A; padding: 0 4px; border-radius: 3px; }
 .notice { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; }
 
 /* Responsive */
